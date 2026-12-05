@@ -16,6 +16,7 @@
   <form method="POST">
     {% csrf_token %}
     <input type="hidden" name="download" value="1">
+    <textarea name="csv_data" style="display:none;">{{ csv_data }}</textarea>
     <button type="submit">Download CSV</button>
   </form>
   {% endif %}
